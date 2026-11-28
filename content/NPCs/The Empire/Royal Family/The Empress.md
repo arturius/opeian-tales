@@ -34,3 +34,5 @@ an escentric with a kind heart?
 - Has a massive, verbosely written biography; a play is performed about her (S34)
 - Other children: Isa and Kasoko (S34); [[Sadiha Imaia Rahalo|Sadiha]] is notably not mentioned among them (S35)
 - "The old wound is as old as the Empress" (S34)
+- Cast a spell to enter the vault while [[Calista Leighlin|Calista]] guarded the magic items (S36)
+- [[Valdar]] is related to her (S36)

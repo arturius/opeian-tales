@@ -26,3 +26,6 @@ Lore:
 - Makes bad choices in love; got in trouble when talking to Long (S33)
 - [[Radomir Trueblood|Radomir]] "confessed" to her, but she thought he meant Mirage (S33)
 - Mirage is overprotective of her; they had a fight (S35)
+- [[Wulfric]] told her everything (S36)
+- At the Assigning Ceremony she and [[Mirage]] were split up on bad terms but stayed a team, assigned to Echelon 3 (S36)
+- Later left Mirage's team and joined [[N'zadi]] (S36)

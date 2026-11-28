@@ -35,3 +35,4 @@ Father was a vampire, human mother. His father left when he was 10.
 - Asked [[Ah'akiala|Key]] about her love life and "confessed" to her; she thought he meant [[Mirage]], and he got friend-zoned (S33)
 - Asked [[Sadiha Imaia Rahalo|Sadiha]] to learn his family's fate [?]; a Sending came from Sadiha (S33)
 - Went fishing in a mock Tenedad lake in the chamber of security, which vanished when he left (S34)
+- Got a Blasting Circlet from the vault (S36)

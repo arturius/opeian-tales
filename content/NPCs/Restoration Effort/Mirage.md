@@ -29,3 +29,5 @@ Lore:
 - Confirmed a link between [[Tenedite]] and the [[Aurean Vale|Barrier]] (S34)
 - Wants to kill someone with peace as the outcome [?] (S34)
 - Is overprotective of Key; the two had a fight (S35)
+- At the Assigning Ceremony she and [[Ah'akiala|Key]] were split up on bad terms but stayed a team, assigned to Echelon 3 (S36)
+- Key later left her team to join [[N'zadi]] (S36)

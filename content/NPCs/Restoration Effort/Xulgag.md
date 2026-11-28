@@ -14,7 +14,11 @@ Home: [[The Naj'Aagu Wild]]??
 
 ---
 Lore:
-
+Shadow steppes Tribal name
+Crimson Tide Clan
+- No ties with [[Tenedad]]
+- Used to be a northern sedentary tribe 
+- One of the old tribe, might have  great uncle from [[Tenedad]]
 #### Summary
 - May have received a gift [?] (S27)
 - Has infernal traces on him (S27)

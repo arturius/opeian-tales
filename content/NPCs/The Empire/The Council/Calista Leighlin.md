@@ -22,3 +22,4 @@ Commander of the Empire
 - The party's contact for major Imperial concerns (S30)
 - Possibly the Commander who gave off evocation and had a brief exchange with [[The Empress]] [?] (S30)
 - Used to have a family (S34); may be immortal [?] (S34)
+- Guarded the magic items while [[The Empress]] cast a spell to enter the vault (S36)

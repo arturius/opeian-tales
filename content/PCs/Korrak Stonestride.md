@@ -37,3 +37,4 @@ Notes:
 - Was shot down when he asked [[Elektra]] to dance (S33); hounds [[Wulfric]] about [[Paige]] (S33)
 - Avvaya examined his demon hand but can't help because of a curse; the curse will stop Revivify from working on him (S35)
 - Researched Avvaya: she likes lilies and riding (S35)
+- Got Adamantine Armor from the vault (S36)

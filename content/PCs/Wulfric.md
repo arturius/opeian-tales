@@ -31,3 +31,4 @@ Has a metal dog
 - Triggered a trap on [[Wesley]]'s adamantine trunk along with [[Professor Celeste Evenstar|Celeste]] (S29)
 - [[Korrak Stonestride|Korrak]] hounds him about Paige (S33)
 - Had a session with [[Avvaya Rahalo|Avvaya]] (S35); ran into [[Reigna]] and Wesley (S35)
+- Told [[Ah'akiala|Key]] everything, then left the group to follow [[Paige]]; the others will message him once they're out of the Empire (S36)

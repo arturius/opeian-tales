@@ -24,3 +24,4 @@ Lore:
 - Turned bright red playing with flowers with Wulfric, then took him for a private chat (S32)
 - Absent-minded and overwhelmed (S33)
 - Kicked out of the [[Restoration Effort|Effort]] over an issue with a dagger; got through with a fail-safe dagger [?]; leaving at the airship (S35)
+- [[Wulfric]] left the group to follow her (S36)
