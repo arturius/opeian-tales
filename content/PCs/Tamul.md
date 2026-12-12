@@ -22,3 +22,4 @@ Follower of Ovphy
 - Foraged herbs on the journey to the Empire (S26); talked with [[Kirill]] (S27)
 - Was mind-controlled during the shadow imp attack, teleported into a tree with [[N'zadi]], and was uncharmed when he fell out; then rushed with [[Paige]] to help the southern group (S28)
 - Searched the [[Pathmobiles]]' trunks with [[Korrak Stonestride|Korrak]] (S29)
+- [[Evelin]]'s clan are sentries and trade route finders for his clan; the message to join the [[Restoration Effort|Effort]] came from Paper Crane [?] (S38)

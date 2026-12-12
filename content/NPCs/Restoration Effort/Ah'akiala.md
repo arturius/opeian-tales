@@ -15,7 +15,7 @@ Home: Southern [[The Naj'Aagu Wild|Wild's]]
 
 ---
 Lore:
-
+Very free spirited and social butterfly who has the ability to get along with most people and beings. She appears naïve and innocent leading to [[Mirage]] to self appoint her self as key's guardian, also meaning that she kept her in the dark about a lot of things that she deemed would strip her of her innocence. This eventually led to a fight between them with [[Wulfric]] and [[Radomir Trueblood|Radomir]] deciding to tell her everything. Making her treat [[Tamul]] more coldly due to him not telling her.
 #### Summary
 - Grew up in the south, close to the [[Demilune Haunt]]; has 2 brothers and a dad (S21)
 - Has travelled for years, keeps a lot of magic items in her room, and is friends with a fairy (S22)

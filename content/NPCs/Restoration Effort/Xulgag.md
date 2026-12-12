@@ -15,6 +15,7 @@ Home: [[The Naj'Aagu Wild]]??
 ---
 Lore:
 Shadow steppes Tribal name
+Quiet and doesn't like to speak to much, keeps to himself
 Crimson Tide Clan
 - No ties with [[Tenedad]]
 - Used to be a northern sedentary tribe 

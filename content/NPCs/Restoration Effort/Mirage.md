@@ -15,7 +15,7 @@ Home: [[Tenedad]]
 
 ---
 Lore:
-
+Witch from [[Tenedad]] who has a dark past, who has a strong desire to get revenge on some one who probbabbly killed someone close to her. She is slow to trust and susspicious of most people and efforts. Saw [[Ah'akiala|Key]] as her innocoence, something she was desperate to protect even to go as far to keep her in the dark about the entire fiend/devil comunication that was happining in the effort and the hidden boxes. Eventually leading to a fight right before we got assigned to our districts. She was not in the mood to talk about it.   
 #### Summary
 - Druid; investigated the [[Pathstow#The Bountiful Bosoms|Bountiful Bosoms]] in insect form (S10)
 - Handed out good berries to children in the slums (S2)

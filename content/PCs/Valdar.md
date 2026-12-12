@@ -5,7 +5,7 @@ created: 2026-11-28 12:25
 ---
 
 Played By:  Kairos
-Associated Groups: [[Party]]
+Associated Groups: [[Party]] [[Restoration Effort]]
 Gender: Male
 Race: High Elf
 Age: 100 ish
@@ -20,3 +20,6 @@ High Elf w/ floral crown, pale skin and blond hair, pink eyes
 - Related to [[The Empress]]; fey, and not born in [[The Aurean Empire|the Empire]] (S36)
 - About 100 years old (S36)
 - Got a Blood Well Vial from the vault (S36)
+- Talked about his training while visiting [[Devora]] (S38)
+- Helped the winery set up (S38)
+- Talked to [[Hrad]] about joining the army (S38)

@@ -4,7 +4,7 @@ password: "vol6"
 Group made in [[Peltragowe]] at the [[Pathstow#Even Star academy]]  by [[Professor Celeste Evenstar]]
 
 ## Our Group
-[[Tamul]], [[Radomir Trueblood|Radomir]], [[Korrak Stonestride|Korrak]], [[Wulfric]]
+[[Tamul]], [[Radomir Trueblood|Radomir]], [[Korrak Stonestride|Korrak]], [[Valdar]]
 
 ## Mirage's Group
 ___

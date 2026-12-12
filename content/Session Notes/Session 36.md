@@ -36,4 +36,4 @@ Date of Session: 2026-11-21 15:28
 - Floating island w/ holes from where they rose. Also floating trees (cosmetic).
 - At the Valley Edge Villa.
 - [[Floating Solace]] is a realm of its own created by Emeberad. No-go zone.
-- Met by Centurion "[[Centurion Cybarah|Cybarah]]", contact in the Valley. Staying at Gull? Inn [?].
+- Met by Centurion "[[Centurion Cybarah|Cybarah]]", contact in the Valley. Staying at Gultworthee Inn [?].

@@ -26,3 +26,6 @@ On the council on and off for a large portion of the empire's history first was 
 - Examined Korrak's demon hand but couldn't help because of a curse that will stop Revivify working (S35)
 - Likes lilies and riding (S35); had a session with [[Wulfric]] (S35)
 - Domain: [[The Emeberad Valley]] and [[Floating Solace]], the Sixth Echelon (Enquea) (S35)
+- Joined the party in the Valley on the 3rd day, with [[Sadiha Imaia Rahalo|Sadiha]] (S37)
+- Gave [[Korrak Stonestride|Korrak]] a booty call (S38)
+- The one to ask about [[Evelin]]'s shrine to [[Zeune]] (S38)

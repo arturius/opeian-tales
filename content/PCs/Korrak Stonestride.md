@@ -38,3 +38,6 @@ Notes:
 - Avvaya examined his demon hand but can't help because of a curse; the curse will stop Revivify from working on him (S35)
 - Researched Avvaya: she likes lilies and riding (S35)
 - Got Adamantine Armor from the vault (S36)
+- Went to the villa, then joined the others to "inspect the houses" (S38)
+- Got a booty call from Avvaya (S38)
+- Already knows [[Lyra]], who hugged him on seeing him (S38)

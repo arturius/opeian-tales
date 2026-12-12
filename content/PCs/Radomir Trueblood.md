@@ -36,3 +36,6 @@ Father was a vampire, human mother. His father left when he was 10.
 - Asked [[Sadiha Imaia Rahalo|Sadiha]] to learn his family's fate [?]; a Sending came from Sadiha (S33)
 - Went fishing in a mock Tenedad lake in the chamber of security, which vanished when he left (S34)
 - Got a Blasting Circlet from the vault (S36)
+- Fell down a hole and was found by [[Devora]], a beekeeper; ate some of her honey, which had effects (S37)
+- The party asked at the barracks for permission for him to climb to the [[Floating Solace|Solace]], but was denied (S38)
+- Had a one night stand with [[Molly]] (S38)
