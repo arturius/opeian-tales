@@ -29,3 +29,4 @@ On the council on and off for a large portion of the empire's history first was 
 - Joined the party in the Valley on the 3rd day, with [[Sadiha Imaia Rahalo|Sadiha]] (S37)
 - Gave [[Korrak Stonestride|Korrak]] a booty call (S38)
 - The one to ask about [[Evelin]]'s shrine to [[Zeune]] (S38)
+- [[Korrak Stonestride|Korrak]] talked to her about devils (S39)

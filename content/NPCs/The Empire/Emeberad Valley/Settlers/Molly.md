@@ -18,3 +18,5 @@ Lore:
 #### Summary
 - From [[Tenedad]], as is [[Mango]] (S38)
 - Had a one night stand with [[Radomir Trueblood|Radomir]] (S38)
+- In [[Valdar]]'s section 2 of the settlers, with [[Mango]] (S39)
+- Took a walk with [[Radomir Trueblood|Radomir]] (S39)

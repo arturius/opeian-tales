@@ -41,3 +41,8 @@ Notes:
 - Went to the villa, then joined the others to "inspect the houses" (S38)
 - Got a booty call from Avvaya (S38)
 - Already knows [[Lyra]], who hugged him on seeing him (S38)
+- Took section 3 of the settlers: [[Drishku]] and [[Xannar]] (S39)
+- [[Lyra]] is going to pay him a visit (S39)
+- Set up a job board in the square (S39)
+- Talked to Avvaya about devils (S39)
+- After seeing [[Sadiha Imaia Rahalo|Sadiha]], scried his sister, who is in the mountains with tribesmen (S39)

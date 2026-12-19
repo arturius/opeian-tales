@@ -39,3 +39,6 @@ Father was a vampire, human mother. His father left when he was 10.
 - Fell down a hole and was found by [[Devora]], a beekeeper; ate some of her honey, which had effects (S37)
 - The party asked at the barracks for permission for him to climb to the [[Floating Solace|Solace]], but was denied (S38)
 - Had a one night stand with [[Molly]] (S38)
+- Took section 1 of the settlers: [[Hrad]], [[Kyleem]] and [[Clora]] (S39)
+- Joined [[Valdar]] at the barracks at the end (S39)
+- Took a walk with [[Molly]] (S39)

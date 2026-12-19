@@ -18,3 +18,5 @@ Lore:
 #### Summary
 - One of three names on the mages' basket, with [[Clora]] and [[Xannar]] (S38)
 - [[Valdar]] talked to Hrad about joining the army (S38)
+- In [[Radomir Trueblood|Radomir]]'s section 1 of the settlers, with [[Kyleem]] and [[Clora]] (S39)
+- [[Valdar]] escorted Hrad to the barracks, where Hrad isn't allowed to train (S39)

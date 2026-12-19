@@ -17,3 +17,5 @@ Lore:
 
 #### Summary
 - In the other house, along with [[Evelin]] (S38)
+- In [[Tamul]]'s section 4 of the settlers, with [[Evelin]] and [[Lyra]] (S39)
+- From [[Peltragowe]], Brussik [?] (S39)

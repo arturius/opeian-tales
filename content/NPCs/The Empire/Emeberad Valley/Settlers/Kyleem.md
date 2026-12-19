@@ -15,3 +15,5 @@ Home: ??
 ---
 Lore:
 
+#### Summary
+- In [[Radomir Trueblood|Radomir]]'s section 1 of the settlers, with [[Hrad]] and [[Clora]] (S39)

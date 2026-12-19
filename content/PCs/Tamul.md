@@ -23,3 +23,5 @@ Follower of Ovphy
 - Was mind-controlled during the shadow imp attack, teleported into a tree with [[N'zadi]], and was uncharmed when he fell out; then rushed with [[Paige]] to help the southern group (S28)
 - Searched the [[Pathmobiles]]' trunks with [[Korrak Stonestride|Korrak]] (S29)
 - [[Evelin]]'s clan are sentries and trade route finders for his clan; the message to join the [[Restoration Effort|Effort]] came from Paper Crane [?] (S38)
+- Took section 4 of the settlers: [[Evelin]], [[Lyra]] and [[Jacob]] (S39)
+- [[Korrak Stonestride|Korrak]] joined him after seeing [[Sadiha Imaia Rahalo|Sadiha]] (S39)

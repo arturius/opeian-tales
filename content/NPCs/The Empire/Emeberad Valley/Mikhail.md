@@ -17,3 +17,4 @@ Lore:
 
 #### Summary
 - An orphan, possibly bullied by [[Xharryl]] for it [?] (S37)
+- A strange boar wandered in a year ago and went to Mikhail's house; the family keeps chickens (S39)

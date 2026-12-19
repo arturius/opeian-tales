@@ -17,3 +17,4 @@ Lore:
 
 #### Summary
 - One of three names on the mages' basket, with [[Clora]] and [[Hrad]] (S38)
+- In [[Korrak Stonestride|Korrak]]'s section 3 of the settlers, with [[Drishku]] (S39)

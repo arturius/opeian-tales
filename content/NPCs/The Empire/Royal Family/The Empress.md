@@ -36,3 +36,4 @@ an escentric with a kind heart?
 - "The old wound is as old as the Empress" (S34)
 - Cast a spell to enter the vault while [[Calista Leighlin|Calista]] guarded the magic items (S36)
 - [[Valdar]] is related to her (S36)
+- Believes that divinity is innate, a spark within you (S39)

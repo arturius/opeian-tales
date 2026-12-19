@@ -25,3 +25,5 @@ Master Diviner
 - In charge of the Second Echelon (Attea), called the Heart, in [[Laumanu]] (S35)
 - Joined the party in the Valley on the 3rd day, with [[Avvaya Rahalo|Avvaya]] (S37)
 - The party offered to ask her about scrying [[Evelin]]'s family (S38)
+- [[Korrak Stonestride|Korrak]] saw her before scrying his sister (S39)
+- Returning the next day for another talk (S39)

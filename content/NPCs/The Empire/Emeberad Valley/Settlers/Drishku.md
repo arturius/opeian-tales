@@ -15,3 +15,5 @@ Home: ??
 ---
 Lore:
 
+#### Summary
+- In [[Korrak Stonestride|Korrak]]'s section 3 of the settlers, with [[Xannar]] (S39)

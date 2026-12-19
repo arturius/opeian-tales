@@ -21,3 +21,6 @@ Lore:
 - Wants to set up a shrine to [[Zeune]]; [[Avvaya Rahalo|Avvaya]] is the one to ask (S38)
 - The party offered to ask [[Sadiha Imaia Rahalo|Sadiha]] about scrying Evelin's family (S38)
 - In the other house, along with [[Jacob]] (S38)
+- In [[Tamul]]'s section 4 of the settlers, with [[Lyra]] and [[Jacob]] (S39)
+- On the shrine: hesitant to open any shrines, and the idea of these gods is rejected [?] (S39)
+- Possibly Evelin's family: the mother is ill and the father is taking care of her [?] (S39)

@@ -17,3 +17,5 @@ Lore:
 
 #### Summary
 - One of three names on the mages' basket, with [[Hrad]] and [[Xannar]] (S38)
+- In [[Radomir Trueblood|Radomir]]'s section 1 of the settlers, with [[Hrad]] and [[Kyleem]] (S39)
+- Has a pet named Thunder (S39)

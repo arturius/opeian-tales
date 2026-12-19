@@ -17,3 +17,5 @@ Lore:
 
 #### Summary
 - Male tabaxi from [[Tenedad]], as is [[Molly]] (S38)
+- In [[Valdar]]'s section 2 of the settlers, with [[Molly]] (S39)
+- Talked with Valdar at the barracks (S39)

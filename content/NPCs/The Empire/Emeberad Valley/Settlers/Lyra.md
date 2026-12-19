@@ -19,3 +19,5 @@ Lore:
 - Red tiefling (S38)
 - Already knows [[Korrak Stonestride|Korrak]]; hugged him on seeing him (S38)
 - The party saw this name on a letter before the settlers arrived (S38)
+- In [[Tamul]]'s section 4 of the settlers, with [[Evelin]] and [[Jacob]] (S39)
+- Is going to pay [[Korrak Stonestride|Korrak]] a visit (S39)

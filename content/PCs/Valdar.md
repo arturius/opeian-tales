@@ -23,3 +23,6 @@ High Elf w/ floral crown, pale skin and blond hair, pink eyes
 - Talked about his training while visiting [[Devora]] (S38)
 - Helped the winery set up (S38)
 - Talked to [[Hrad]] about joining the army (S38)
+- Took section 2 of the settlers: [[Molly]] and [[Mango]] (S39)
+- Escorted [[Hrad]] to the barracks, where Hrad isn't allowed to train; talked with Mango (S39)
+- Went with the druid to a hidden place (S39)
